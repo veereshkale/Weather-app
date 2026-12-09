@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071b33">
+  <meta name="description" content="Current weather conditions for cities around the world.">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="weather-card">
+    <p class="eyebrow">WEATHER, WHEREVER YOU ARE</p>
+    <h1>Weather <span>today</span></h1>
+    <p class="intro">Get current conditions for any city.</p>
+    <form class="search" id="weather-form">
+      <label class="visually-hidden" for="city">City name</label>
+      <input type="search" id="city" name="city" placeholder="Enter a city" autocomplete="off" required>
+      <button id="search" type="submit">Get weather</button>
+    </form>
+    <p id="status" class="status" role="status" aria-live="polite">Search for a city to see its weather.</p>
+    <section id="weather-info" class="weather-info" aria-live="polite" hidden>
+      <div class="conditions">
+        <span id="weather-icon" class="weather-icon" aria-hidden="true">☀️</span>
+        <div><h2 id="place"></h2><p id="condition" class="condition"></p></div>
+      </div>
+      <p id="temperature" class="temperature"></p>
+      <div class="details">
+        <p>Feels like <strong id="feels-like"></strong></p>
+        <p>Humidity <strong id="humidity"></strong></p>
+        <p>Wind <strong id="wind"></strong></p>
+      </div>
+    </section>
+    <p class="attribution">Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noreferrer">Open-Meteo</a></p>
+  </main>
+  <script src="v.js"></script>
+</body>
+</html>
