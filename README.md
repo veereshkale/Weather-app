@@ -1,43 +1,23 @@
 # Weather App
 
-A responsive browser application for checking current weather conditions by city.
+A responsive browser application for checking current weather conditions by city using Open-Meteo.
+
+![Project screenshot](./screenshot.png)
 
 ## Features
-
-- City search through the Open-Meteo geocoding API
-- Current temperature, apparent temperature, humidity, and wind speed
-- Weather condition and day/night icons
-- Loading, not-found, and API error states
-- Responsive layout for desktop and mobile screens
+- City geocoding
+- Current temperature and weather conditions
+- Loading and not-found states
+- Responsive layout
 
 ## Technologies
-
-- HTML
-- CSS
-- JavaScript
-- Open-Meteo Geocoding API
-- Open-Meteo Forecast API
+HTML, CSS, JavaScript, and Open-Meteo APIs.
 
 ## Run locally
-
-Open `index.html` directly in a browser, or serve the repository with a local HTTP server:
-
 ```bash
 python -m http.server 8000
 ```
-
-Then open `http://localhost:8000`.
+Open `http://localhost:8000`.
 
 ## Live demo
-
 https://veereshkale.github.io/Weather-app/
-
-## Project structure
-
-```text
-Weather-app/
-├── index.html
-├── style.css
-├── v.js
-└── .github/workflows/static.yml
-```
